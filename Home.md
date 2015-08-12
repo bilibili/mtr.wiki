@@ -2,7 +2,7 @@
  * 原生 mtr 添加了 位置显示 和 DNS反向解析。
 ### 编译环境准备
 
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    ruby -e '$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)'
     brew install automake
     brew install wget
 
