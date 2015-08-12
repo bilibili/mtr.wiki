@@ -23,4 +23,4 @@
 
 #### 截图
 
-![MAC运行截图](http://photo.weibo.com/1690007225/wbphotos/large/mid/3875095627433380/pid/64bb76b9gw1ev01oyul45j20pd0b441o)
+![MAC运行截图](http://ww1.sinaimg.cn/large/64bb76b9gw1ev01oyul45j20pd0b441o.jpg)
