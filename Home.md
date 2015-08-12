@@ -1,4 +1,5 @@
 ## MAC 安装使用
+ * 原生 mtr 添加了 位置显示 和 DNS反向解析。
 ### 编译环境准备
 
     brew install automake
